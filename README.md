@@ -1,4 +1,4 @@
-# Sistem Deteksi Kantuk Pengendara Mobil Lansia Berbasis Visi Komputer dan Mikrokontroler
+# Sistem Deteksi Mengantuk Pengendara Mobil Lansia Berbasis Visi Komputer dan Mikrokontroler
 
 Purwarupa sistem pemantauan keselamatan pengendara mobil lansia berbasis *computer vision* (MediaPipe & OpenCV), kendali suara berbahasa Indonesia, serta aktuator kendaraan beroda penggerak diferensial menggunakan mikrokontroler **ESP32** dan driver motor **L298N**.
 
